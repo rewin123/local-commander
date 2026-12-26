@@ -1,0 +1,86 @@
+LOCAL COMMANDER    0.3.5
+
+Extract the entire game folder. Open index.html in desktop Firefox, Chrome or Chromium
+with hardware acceleration enabled. For Russian, open ru.html.
+Keep the data and audio folders next to both pages.
+
+If your browser blocks local files, run this command inside the game folder
+    python -m http.server 8107 --bind 127.0.0.1
+Then open http://127.0.0.1:8107/
+
+CAVALRY CHARGE
+Choose Cavalry charge, then Overhead and Impact. At eight seconds, press Space
+and Show braced. Cyan marks fallen infantry and gold marks fallen horses.
+H hides the interface. F3 detaches the camera. In battle, give Brace against
+cavalry early. Troops need unspent pila, a frontal approach and at least
+0.9 seconds after the order reaches them.
+
+FORMATION DRILL
+Select Formation drill. At 12 seconds, watch the outside files take the long way around.
+Use ‹ and › to jump between orders. Switch unit and Switch view change the subject and angle.
+Space pauses. Comma and period step through the recording. F3 detaches the camera. H hides the timeline.
+In battle, mounted WASD requests a bearing relative to your gaze. Allow about 3.2 m to stop at a gallop.
+
+SEE THE LINES MEET
+Choose Watch the clash to start a replay at eye level among the ranks.
+Space pauses. Comma and period step back or forward by 0.1 seconds.
+Hold Shift for 0.4-second steps. Drag with the left mouse button to look
+around. H hides the timeline in free flight. F3 returns to Caesar.
+Choose Play this battle to take command from the start.
+
+YOUR FIRST BATTLE
+Choose Pharsalus and Caesar. Keep the historical armies.
+War Council → Start battle → To the field.
+Hold C, tap 1 twice, then release C. This sounds the Advance call.
+Watch the right wing. Some troops have orders to fall back on this signal.
+
+WASD moves you. Shift speeds up. E mounts or dismounts. Hold the right
+mouse button to raise your shield. P pauses and shows the controls.
+Stay alive. If you fall, you lose.
+
+GIVE ORDERS
+Hold C or Ctrl. Choose 1 for trumpet, 2 for banner, 3 for voice or 4 for
+a runner. For a signal, point at a call to check the plan, then left-click
+to send it. Release C before sending to cancel.
+
+For voice or a runner, choose a commander or use the center of the wheel
+to pick a friendly unit in sight. Aim at visible ground or troops.
+Space lists actions. Scroll to choose. V switches between voice and runner.
+Right-click or press Enter to send. Backspace goes back one step.
+
+Hold Tab to read your plan and reports. The battle runs at normal speed
+while you read or give orders. Use + and - to change speed from 1× to 8×.
+
+PLAN A SECOND ATTEMPT
+At the War Council, red is yours and blue is the enemy. Hover over units
+to identify them. Scroll to zoom, right-drag to pan and drag a round
+commander token to redeploy a group. Test the trumpet calls and use
+Rehearse to see which units will receive each signal at their starting
+positions. Noise and movement can change that once the battle begins.
+
+INSPECT THE FIELD
+F2 opens the debug layers. Toggle 1 grid, 2 pressure, 3 melee, 4 paths,
+5 orders, 6 grass wear. Press 0 to clear all layers.
+F6 shows which processor handles the grass. The game selects WebGPU
+when hardware compute works. CPU processing takes over automatically
+if WebGPU is unavailable or lost. Both paths use WebGL 2 for drawing.
+Layer 6 shows traffic across both armies on a 1 m grid. Teal tracks
+show light wear, yellow medium wear and red heavy wear. Scrub back
+in the replay to see earlier tracks. A fresh battle clears the field.
+F3 toggles free flight. Use WASD, Q/E for altitude, Shift for speed
+and G to jump to the action. In a live battle your commander stays put
+and can still be killed. F4 toggles automatic calls during live free flight.
+
+GRAPHICS
+Press F6 to choose Standard, High or Ultra. The panel shows the internal
+render resolution. F7 compares lighting with effects on and off.
+
+Start with Standard. Choose High to see detailed troops farther away.
+High doubles the width and height of shadow maps and water reflections
+while keeping the same render resolution as Standard.
+
+Ultra adds supersampling to High. At 1080p and 100% display scaling, it
+renders at 2880×1620 and scales the image down to your screen. Internal
+resolution tops out at 3840×2160. If the camera feels sluggish, try High.
+
+See GUIDE-EN.md for tactics and replay tips.

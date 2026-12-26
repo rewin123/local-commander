@@ -1,0 +1,51 @@
+/* Command controls sit below the line of sight. Keep reports clear of the order draft. */
+body:has(#order:not(:empty)) #toast{bottom:auto;top:3%;max-width:65vw}
+#order .disk{font:inherit;color:var(--ivory);padding:4px}
+#order .disk:hover{border-color:var(--gold)}
+#order .petal em{font-style:normal}
+#order .prompt{bottom:3vh;max-width:92vw;white-space:normal;width:max-content;background:#0d211eea;line-height:1.45;text-wrap:balance}
+#order .menu-tip strong{font:16px/1.35 var(--face);color:#f3d09a}
+#order .direct{padding:10px 24px}
+#order .direct strong{font-size:24px;margin:3px 0}
+#order .who{color:#edce95;font-size:14px}
+#order .switch{font-size:13px;color:#c5d6cd;margin-top:3px}
+.orders-list{position:absolute;right:2vw;top:3vh;max-width:240px;padding:8px 0;background:#0d211eea;border:1px solid var(--line);font-size:14px;line-height:clamp(20px,3.55vh,29px)}
+.orders-list div{padding:0 12px}
+.orders-list b{display:inline-block;width:22px;color:var(--gold);font:13px monospace}
+.orders-list .chosen{color:#fff3dc;background:#874822}
+@media(max-height:660px){
+ #order .menu-tip{bottom:1.8vh;padding:7px 15px}
+ #order .direct{padding:7px 14px}
+ #order .direct strong{font-size:21px}
+}
+.orders-list.roster{top:50%;transform:translateY(-50%);width:218px;line-height:2.1}
+.orders-list.roster small{display:block;color:var(--gold);font-size:12px;padding:3px 12px}
+.orders-list.roster b{width:33px}
+@media(min-height:600px){
+ .orders-list:not(.roster){line-height:clamp(20px,3.38vh,28px)}
+}
+@media(max-width:925px){
+ .orders-list.roster{width:174px;font-size:12px;line-height:1.75}
+ .orders-list.roster div{padding:0 6px}
+ .orders-list.roster b{width:26px}
+}
+@media(max-width:800px){.orders-list.roster{display:none}}
+.call-icon{width:32px;height:20px;vertical-align:middle;color:#e3ba7e}
+#order .rose.signal{width:397px;height:397px}
+#order .signal .petal{width:167px;padding:8px 6px;min-height:87px;gap:4px}
+#order .signal .petal span{max-width:151px;font-size:20px;line-height:1.04;text-wrap:balance}
+#order .signal .petal kbd{position:absolute;left:8px;top:7px;min-width:19px;font-size:11px}
+#order .signal .petal .call-icon{width:43px;height:21px}
+#order .signal .selected em,#order .signal .selected svg{color:#ffeac4}
+.call-picker small{margin:12px 0 4px;letter-spacing:1.2px;font-size:10px}
+.call-bank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.call-bank button{display:flex;align-items:center;text-align:left;gap:7px;font:16px/1.1 var(--face);overflow-wrap:anywhere;padding:6px 8px;white-space:normal}
+.call-bank .call-icon{flex:0 0 26px}
+.call-name{margin:9px 0 1px}
+.call-name label{font-size:13px;flex:0 0 45%;color:#e3ba7e}
+.call-name button.flat{display:block;font:13px Arial;padding:2px 0}
+.sign-note i{display:inline-block;font-size:12px;margin-left:4px;color:#dab884}
+.sign-note b svg{margin-top:0}
+@media(max-height:650px){#order .rose.signal{top:46%}#order .signal .petal{padding:5px 6px}#order .menu-tip strong{font-size:14px}}
+#pane .slot .signal-officer+select{flex:1.24}
+#pane .slot .signal-officer~select{font-size:clamp(12px,.85vw,14px)}
