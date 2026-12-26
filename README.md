@@ -8,6 +8,12 @@ From a ridge you can see both wings. Down among the shields you can shout to nea
 
 [![Infantry and cavalry moments before contact in the in-game replay](docs/charge.jpg)](https://rewin123.github.io/local-commander/#line)
 
+## Day one at Pharsalus
+
+[Watch the 32-second field report](https://github.com/rewin123/local-commander/releases/download/v0.3.5/Local-Commander-Day-One-EN.mp4) · [Download the game](https://github.com/rewin123/local-commander/releases/tag/v0.3.5)
+
+My trumpet call reached the cavalry 6.1 seconds after I gave the order. I rode out to check on them and ran straight into Pompey’s horsemen. The replay shows how I lost the battle with 3,041 men still fit to fight.
+
 ## Try it
 
 - **Fight a battle.** Choose Pharsalus and Caesar, keep the historical armies and enter the War Council. Rehearse the first trumpet call. In battle, hold **C**, press **1** twice and release **C**. Watch how different units respond to the same signal.
